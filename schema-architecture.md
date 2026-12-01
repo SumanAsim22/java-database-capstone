@@ -4,7 +4,7 @@ This Spring Boot application follows a **three-tier architecture** pattern:
 
 **1. Presentation Layer**
    - Thymeleaf templates render server-side dynamic HTML web pages for Admin and Doctor dashboards
-   - REST APIs generate structured JSON responses for front-end modules such as Appointment and Patient dashboards
+   - REST APIs generate structured JSON responses for front-end modules such as Appointment and Patient Records
      
 **2. Application Layer**
    - Controllers serve as entry points for routing requests from the clients (both MVC and REST) to backend services
