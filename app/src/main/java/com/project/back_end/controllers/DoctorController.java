@@ -15,7 +15,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController // 1. REST API Controller
-@RequestMapping("${api.path}doctor") // e.g., /api/doctor
+@RequestMapping("/doctor") // e.g., /api/doctor
 public class DoctorController {
 
     private final DoctorService doctorService;
